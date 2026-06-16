@@ -1,0 +1,130 @@
+[
+  {
+    "_id": "usr_admin1",
+    "name": "Danush Kumar",
+    "email": "danushkumar@titangear.com",
+    "password": "$2b$10$oSRVoS23HdNjDWy/D12/q.nuyDFfhhFBUJLiiFxQyxtTQp2B2y9yu",
+    "role": "admin",
+    "phone": "+91 99999 99999",
+    "address": {
+      "street": "101 Titan Plaza",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "zipCode": "110001",
+      "country": "India"
+    },
+    "createdAt": "2026-06-09T14:30:26.890Z"
+  },
+  {
+    "_id": "usr_admin2",
+    "name": "Titan Admin",
+    "email": "admin@titangear.com",
+    "password": "$2b$10$oSRVoS23HdNjDWy/D12/q.Eo/TPc4HfHRAqItjCs4b36vC8lpdH.W",
+    "role": "admin",
+    "phone": "+91 99999 88888",
+    "address": {
+      "street": "102 Titan Arena",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "zipCode": "110001",
+      "country": "India"
+    },
+    "createdAt": "2026-06-09T14:30:26.890Z"
+  },
+  {
+    "_id": "usr_user1",
+    "name": "Danush",
+    "email": "danush@titangear.com",
+    "password": "$2b$10$oSRVoS23HdNjDWy/D12/q.5zGrTlgbpLFR0JiHKQsDXNIvDdeq4nC",
+    "role": "user",
+    "phone": "+91 88888 88888",
+    "address": {
+      "street": "42 Active Fitness Lane",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "zipCode": "400001",
+      "country": "India"
+    },
+    "createdAt": "2026-06-09T14:30:26.890Z"
+  },
+  {
+    "_id": "usr_user2",
+    "name": "Akash",
+    "email": "akash@titangear.com",
+    "password": "$2b$10$oSRVoS23HdNjDWy/D12/q.8qtKP7FddFlyhutNNvCs33kwYZ/stuS",
+    "role": "user",
+    "phone": "+91 77777 77777",
+    "address": {
+      "street": "12 Sports Club Avenue",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "zipCode": "600001",
+      "country": "India"
+    },
+    "createdAt": "2026-06-09T14:30:26.890Z"
+  },
+  {
+    "_id": "usr_user3",
+    "name": "Harani",
+    "email": "harani@titangear.com",
+    "password": "$2b$10$oSRVoS23HdNjDWy/D12/q.8ea043RB.XTtAC1dbB6weJj44t5k12i",
+    "role": "user",
+    "phone": "+91 66666 66666",
+    "address": {
+      "street": "77 Fitness Court Road",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "zipCode": "560001",
+      "country": "India"
+    },
+    "createdAt": "2026-06-09T14:30:26.890Z"
+  },
+  {
+    "_id": "id_wz6cw8i7z_1781063429887",
+    "name": "dhushy",
+    "email": "dhushy@titansport.com",
+    "phone": "7984561230",
+    "password": "$2b$10$dmoMRwdSR4jcry9js3xscuxzBv5kN/wibcBRGBJJEBCcFq7u/32b.",
+    "role": "user",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zipCode": "",
+      "country": ""
+    },
+    "createdAt": "2026-06-10T03:50:29.887Z"
+  },
+  {
+    "_id": "id_xsaxzicpk_1781065958402",
+    "name": "dhanaseelan",
+    "email": "dhanaseelan@titansport.com",
+    "phone": "7894561230",
+    "password": "$2b$10$TbwSpcRr7/fw676zr8DnmeVuMQSuXKmB0gxoDgymYoos4vMu3KckG",
+    "role": "user",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zipCode": "",
+      "country": ""
+    },
+    "createdAt": "2026-06-10T04:32:38.402Z"
+  },
+  {
+    "_id": "id_ank5v1mfe_1781066123771",
+    "name": "harini",
+    "email": "harini@titansport.com",
+    "phone": "7894561230",
+    "password": "$2b$10$bVEPhLMdCrAHdroY639BPOSIVqDC3gpwINyJoYHaOhui1F.nDJCJ2",
+    "role": "user",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zipCode": "",
+      "country": ""
+    },
+    "createdAt": "2026-06-10T04:35:23.771Z"
+  }
+]

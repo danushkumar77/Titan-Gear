@@ -1,0 +1,175 @@
+[
+  {
+    "_id": "prod_1",
+    "name": "SG Savage English Willow Cricket Bat",
+    "description": "Selected Grade English willow, traditionally shaped with thick edges and a light pickup. Built for heavy hitter batsmen.",
+    "price": 15999,
+    "discountPrice": 13499,
+    "category": "Cricket",
+    "brand": "SG",
+    "images": [
+      "/cricket_bat.png"
+    ],
+    "stock": 8,
+    "size": [
+      "Short Handle",
+      "Long Handle"
+    ],
+    "color": [
+      "White Grip",
+      "Yellow Grip"
+    ],
+    "rating": 4.8,
+    "reviewsCount": 2,
+    "createdAt": "2026-06-08T14:30:26.890Z"
+  },
+  {
+    "_id": "prod_2",
+    "name": "SG Tournament Leather Cricket Ball",
+    "description": "Alum tanned leather, four-piece construction with a water-resistant seam. Specially engineered for league cricket matches.",
+    "price": 999,
+    "category": "Cricket",
+    "brand": "SG",
+    "images": [
+      "/cricket_ball.png"
+    ],
+    "stock": 35,
+    "color": [
+      "Red",
+      "White"
+    ],
+    "rating": 4.2,
+    "reviewsCount": 1,
+    "createdAt": "2026-06-07T14:30:26.890Z"
+  },
+  {
+    "_id": "prod_3",
+    "name": "Nike Mercurial Vapor Soccer Cleats",
+    "description": "Engineered synthetic upper with speed ribs for enhanced ball touch. Features multi-ground traction plates for acceleration.",
+    "price": 7999,
+    "discountPrice": 6799,
+    "category": "Sports Shoes",
+    "brand": "Nike",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600"
+    ],
+    "stock": 12,
+    "size": [
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "color": [
+      "Neon Red",
+      "Cyber Yellow"
+    ],
+    "rating": 4.7,
+    "reviewsCount": 2,
+    "createdAt": "2026-06-06T14:30:26.890Z"
+  },
+  {
+    "_id": "prod_4",
+    "name": "Adidas FIFA League Football",
+    "description": "TSBE seamless construction for a predictable trajectory and low water uptake. Passed FIFA testing for circumference, weight, rebound.",
+    "price": 2499,
+    "category": "Football",
+    "brand": "Adidas",
+    "images": [
+      "https://images.unsplash.com/photo-1551958219-acbc608c6377?q=80&w=600"
+    ],
+    "stock": 3,
+    "color": [
+      "Classic White/Black"
+    ],
+    "rating": 4.4,
+    "reviewsCount": 1,
+    "createdAt": "2026-06-05T14:30:26.890Z"
+  },
+  {
+    "_id": "prod_5",
+    "name": "Spalding TF-1000 Composite Basketball",
+    "description": "Exclusive ZK composite leather cover for advanced moisture management. Deep channels for premium grip.",
+    "price": 5499,
+    "discountPrice": 4899,
+    "category": "Basketball",
+    "brand": "Spalding",
+    "images": [
+      "https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=600"
+    ],
+    "stock": 15,
+    "size": [
+      "Size 7"
+    ],
+    "color": [
+      "Classic Orange"
+    ],
+    "rating": 4.9,
+    "reviewsCount": 1,
+    "createdAt": "2026-06-04T14:30:26.891Z"
+  },
+  {
+    "_id": "prod_6",
+    "name": "Yonex Nanoflare Graphite Badminton Racket",
+    "description": "High elasticity graphite frame, slim shaft, built-in T-Joint. Ideal for rapid swing speeds and defensive control.",
+    "price": 6999,
+    "discountPrice": 5999,
+    "category": "Badminton",
+    "brand": "Yonex",
+    "images": [
+      "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?q=80&w=600"
+    ],
+    "stock": 9,
+    "color": [
+      "Stealth Black",
+      "Sonic Blue"
+    ],
+    "rating": 4.6,
+    "reviewsCount": 1,
+    "createdAt": "2026-06-03T14:30:26.891Z"
+  },
+  {
+    "_id": "prod_7",
+    "name": "Hex-Grip Hexagonal Dumbbells Set",
+    "description": "Cast iron dumbbells coated in high-durability rubber to protect gym floorings. Features contoured knurled chrome handles.",
+    "price": 4999,
+    "category": "Gym Equipment",
+    "brand": "TitanFit",
+    "images": [
+      "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600"
+    ],
+    "stock": 4,
+    "size": [
+      "10 KG Pair",
+      "15 KG Pair"
+    ],
+    "rating": 4.5,
+    "reviewsCount": 1,
+    "createdAt": "2026-06-02T14:30:26.891Z"
+  },
+  {
+    "_id": "prod_8",
+    "name": "Manchester United Home Jersey 26/27",
+    "description": "Recycled dry-fit polyester knit structure. Ventilated mesh inserts with heat-applied team crest and sponsor logos.",
+    "price": 3999,
+    "discountPrice": 3299,
+    "category": "Jerseys",
+    "brand": "Adidas",
+    "images": [
+      "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?q=80&w=600"
+    ],
+    "stock": 22,
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "color": [
+      "Red/White"
+    ],
+    "rating": 4.8,
+    "reviewsCount": 1,
+    "createdAt": "2026-06-01T14:30:26.891Z"
+  }
+]

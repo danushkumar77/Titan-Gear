@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "ban_1",
+    "title": "UP TO 50% OFF ON ATHLETIC GEAR",
+    "subtitle": "Premium shoes, jerseys and equipment built for high performance athletes.",
+    "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200",
+    "link": "/products",
+    "active": true
+  },
+  {
+    "_id": "ban_2",
+    "title": "UNLEASH POWER: NEW ENGLISH WILLOW BATS",
+    "subtitle": "Traditional profile SG and Kookaburra bats with supreme balance.",
+    "image": "/cricket_bat.png",
+    "link": "/products?category=Cricket",
+    "active": true
+  }
+]

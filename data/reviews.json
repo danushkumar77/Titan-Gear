@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "rev_1",
+    "user": "usr_user1",
+    "product": "prod_1",
+    "rating": 5,
+    "comment": "Absolutely amazing balance. Feels light in the hand but drives the ball effortlessly.",
+    "status": "Approved",
+    "createdAt": "2026-06-09T14:30:26.891Z"
+  },
+  {
+    "_id": "rev_2",
+    "user": "usr_user1",
+    "product": "prod_3",
+    "rating": 5,
+    "comment": "Fits perfectly, feels lightweight on the pitch. Superior turf traction.",
+    "status": "Approved",
+    "createdAt": "2026-06-09T14:30:26.891Z"
+  }
+]

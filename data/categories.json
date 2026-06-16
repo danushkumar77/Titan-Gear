@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "cat_1",
+    "name": "Cricket",
+    "description": "English Willow Bats, Premium Balls & Safety Gear",
+    "image": "/cricket_ball.png"
+  },
+  {
+    "_id": "cat_2",
+    "name": "Football",
+    "description": "Soccer Balls, Cleats, Guards & Training Cones",
+    "image": "https://images.unsplash.com/photo-1551958219-acbc608c6377?q=80&w=600"
+  },
+  {
+    "_id": "cat_3",
+    "name": "Basketball",
+    "description": "Composite Leather Basketballs & Net Accessories",
+    "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=600"
+  },
+  {
+    "_id": "cat_4",
+    "name": "Volleyball",
+    "description": "Tournament Grade Volleyballs & Nets",
+    "image": "https://images.unsplash.com/photo-1579250218154-e153f7fbc911?q=80&w=600"
+  },
+  {
+    "_id": "cat_5",
+    "name": "Badminton",
+    "description": "Graphite Rackets, Synthetic Shuttlecocks & Grips",
+    "image": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?q=80&w=600"
+  },
+  {
+    "_id": "cat_6",
+    "name": "Tennis",
+    "description": "High-Bounce Tennis Balls & Light Frames",
+    "image": "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?q=80&w=600"
+  },
+  {
+    "_id": "cat_7",
+    "name": "Running",
+    "description": "Speed trackers, hydration packs and gear",
+    "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?q=80&w=600"
+  },
+  {
+    "_id": "cat_8",
+    "name": "Cycling",
+    "description": "Aero helmets, safety lights and biking gloves",
+    "image": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=600"
+  },
+  {
+    "_id": "cat_9",
+    "name": "Gym Equipment",
+    "description": "Chrome Dumbbells, Kettlebells & Resistance Bands",
+    "image": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600"
+  },
+  {
+    "_id": "cat_10",
+    "name": "Fitness Accessories",
+    "description": "Anti-Slip Yoga Mats, Shakers & Jump Ropes",
+    "image": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600"
+  },
+  {
+    "_id": "cat_11",
+    "name": "Jerseys",
+    "description": "Dry-Fit Club Jerseys & Training Tees",
+    "image": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?q=80&w=600"
+  },
+  {
+    "_id": "cat_12",
+    "name": "Sports Shoes",
+    "description": "High-Performance Cleats, Running Shoes & Court Shoes",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600"
+  }
+]
